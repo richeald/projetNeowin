@@ -1,4 +1,4 @@
-# Agama: A Service-based Linux Installer
+# Agama: EN COUR DE DEVELLOPPEMENT 
 
 [![CI - Rust](https://github.com/openSUSE/agama/actions/workflows/ci-rust.yml/badge.svg)](https://github.com/openSUSE/agama/actions/workflows/ci-rust.yml)
 [![CI - Service](https://github.com/openSUSE/agama/actions/workflows/ci-service.yml/badge.svg)](https://github.com/openSUSE/agama/actions/workflows/ci-service.yml)
